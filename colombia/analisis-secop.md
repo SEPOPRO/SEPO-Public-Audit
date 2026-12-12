@@ -1,5 +1,5 @@
 # Análisis de Riesgos — SECOP II Colombia
-**Fecha:** 2026-12-11
+**Fecha:** 2026-12-12
 **Motor:** SEPO Forensic Audit Engine v2026
 
 ## Indicadores SECOP II
