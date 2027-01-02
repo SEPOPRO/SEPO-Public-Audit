@@ -1,5 +1,5 @@
 # Informe de Riesgos — Licitaciones MOP Chile
-**Fecha:** 2027-01-01
+**Fecha:** 2027-01-02
 **Motor:** SEPO Forensic Audit Engine v2026
 
 ## Resumen Ejecutivo
